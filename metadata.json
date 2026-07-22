@@ -1,0 +1,6 @@
+{
+  "name": "Dayat Racing",
+  "description": "E-Commerce Suku Cadang Kendaraan Premium & Racing Performance Parts",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
